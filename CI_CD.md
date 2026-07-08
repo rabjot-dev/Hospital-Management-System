@@ -109,3 +109,23 @@ Deployment Features
 - Health Verification
 - NGINX Reload
 - HTTPS Enabled
+
+
+Git Push
+     │
+     ▼
+GitHub Actions
+     │
+     ▼
+Deploy
+     │
+     ▼
+Health Check
+     │
+ ┌───┴────┐
+ │        │
+Pass    Fail
+ │        │
+ │    Manual Rollback
+ │        │
+ └────────┘

@@ -67,6 +67,18 @@ Hospital-Management-System
 
 ---
 
+## Deployment
+
+Deployment includes:
+
+- GitHub Actions
+- PM2
+- NGINX
+- Health Checks
+- Manual Rollback Strategy
+
+---
+
 ## Clone Repository
 
 ```bash
