@@ -1,0 +1,9 @@
+[submodule "HMS_Backend"]
+	path = HMS_Backend
+	url = https://github.com/rabjot-dev/HMS_backend.git
+[submodule "HMS_Frontend"]
+	path = HMS_Frontend
+	url = https://github.com/rabjot-dev/HMS-Frontend.git
+[submodule "HMS_Mobile"]
+	path = HMS_Mobile
+	url = https://github.com/rabjot-dev/HMSMobile.git
